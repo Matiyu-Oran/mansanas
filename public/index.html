@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calatagan Tourism</title>
+  <link rel="icon" href="icon.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="icon.jpg" alt="">
+    <div class="grow"><h1>Calatagan Tourism</h1><small id="tideLine"></small></div>
+    <button class="icon" data-act="ai" aria-label="AI Guide">✨</button>
+    <button class="icon" data-act="about" aria-label="About">ℹ️</button>
+    <button class="icon" data-act="account" aria-label="Account">👤</button>
+  </header>
+  <main>
+    <section id="dashboard"></section>
+      <section id="food" hidden></section>
+      <section id="activities" hidden></section>
+      <section id="explore" hidden>
+      <div class="row"><input id="search" class="grow" type="search" placeholder="Search Calatagan spots, beaches..."><button id="viewBtn" data-act="view">List</button></div>
+      <div id="cats" class="chips"></div>
+      <div id="map"></div>
+      <div id="spotList" hidden></div>
+    </section>
+    <section id="events" hidden></section>
+    <section id="transit" hidden></section>
+    <section id="trips" hidden></section>
+  </main>
+  <nav>
+    <button data-tab="dashboard" class="on">🏠<span>Home</span></button>
+    <button data-tab="explore">🧭<span>Places</span></button>
+    <button data-tab="food">🍽️<span>Food</span></button>
+    <button data-tab="activities">🏄<span>Activities</span></button>
+    <button data-tab="events">📅<span>Events</span></button>
+    <button data-tab="transit">🚌<span>Transit</span></button>
+    <button data-tab="trips">🧳<span>My Trips</span></button>
+  </nav>
+  <dialog id="dlg"></dialog>
+  <div id="toast" role="status" popover="manual"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
